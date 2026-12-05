@@ -1,1 +1,245 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Shahii ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #42152e, #160b19 65%, #080609);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 550px;
+    margin: 45px auto;
+    padding: 30px 22px;
+    border: 1px solid #a94d78;
+    border-radius: 28px;
+    background: rgba(255,255,255,0.055);
+    box-shadow: 0 0 40px #d83c7830;
+}
+
+h1 {
+    color: #ff9bc6;
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #e9b8ce;
+    font-size: 15px;
+}
+
+.heart {
+    font-size: 75px;
+    margin: 25px;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.18); }
+}
+
+button {
+    background: linear-gradient(135deg, #ff8fba, #c83d78);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 28px;
+    font-size: 17px;
+    margin: 12px 5px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #ff5d9a40;
+}
+
+button:active { transform: scale(.96); }
+
+#letter {
+    display: none;
+    margin-top: 28px;
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.message {
+    color: #ffe5ef;
+    font-size: 18px;
+    line-height: 2.2;
+    text-align: center;
+}
+
+.message h2 {
+    color: #ff9bc6;
+    font-size: 25px;
+}
+
+.divider {
+    color: #ff8fba;
+    margin: 25px;
+    font-size: 22px;
+}
+
+.final {
+    display: none;
+    color: #ff9bc6;
+    font-size: 22px;
+    line-height: 2;
+    margin-top: 25px;
+    animation: appear 2s;
+}
+
+.footer {
+    color: #c98aa9;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+.floating {
+    position: fixed;
+    bottom: -30px;
+    font-size: 20px;
+    pointer-events: none;
+    animation: floatUp 7s linear forwards;
+    z-index: -1;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>For My Shahii ❤️</h1>
+
+    <p class="subtitle">A little surprise for the most special girl</p>
+
+    <div class="heart">💗</div>
+
+    <h2>يا شاهيي...</h2>
+
+    <p>في رسالة صغيرة من قلبي ليكي 🥹</p>
+
+    <button onclick="openLetter()">افتحي رسالتك يا حبيبتي 💌</button>
+
+    <div id="letter">
+
+        <div class="divider">ـــــــــ ❤️ ـــــــــ</div>
+
+        <div class="message">
+
+            <h2>إلى أجمل شاهيي في الدنيا ❤️</h2>
+
+            <p>
+            عارفة يا شاهيي، يمكن الكلام مهما كان حلو
+            مش هيقدر يوصف إنتِ غالية عندي قد إيه.
+            </p>
+
+            <p>
+            أنا مش محتاج مناسبة علشان أقولك إني بحبك،
+            ولا محتاج سبب علشان أكون مبسوط بوجودك.
+            إنتِ لوحدك سبب كفاية إن يومي يبقى أحلى.
+            </p>
+
+            <p>
+            بحب تفاصيلك، ضحكتك، كلامك،
+            وحتى الحاجات الصغيرة اللي يمكن إنتِ مش واخدة بالك منها.
+            </p>
+
+            <p>
+            نفسي أكون دايماً الشخص اللي تطمني معاه،
+            اللي تلاقيه جنبك وقت تعبك قبل فرحتك،
+            واللي مهما الدنيا اتغيرت تفضلي متأكدة إنه بيختارك.
+            </p>
+
+            <p>
+            مش بوعدك إن كل الأيام هتبقى سهلة،
+            بس أوعدك إني أتمنى أعيش الحلو والصعب معاكي،
+            ونفضل سند لبعض.
+            </p>
+
+            <div class="divider">ـــــــــ 💗 ـــــــــ</div>
+
+            <h2>وعايز أقولك حاجة كمان...</h2>
+
+            <p>
+            وجودك في حياتي نعمة كبيرة،
+            وأنا بتمنى من قلبي إن ربنا يديمك ليا،
+            ويكتب لنا أيام حلوة أكتر من اللي بنحلم بيها.
+            </p>
+
+        </div>
+
+        <button onclick="showFinal()">وفيه حاجة أخيرة... ❤️</button>
+
+        <div id="final" class="final">
+
+            بحبك يا شاهيي ❤️
+
+            <p>
+            واللي جاي من عمري نفسي يكون معاكي...
+            وكل يوم أختارك من أول وجديد. 🥹
+            </p>
+
+            <div class="heart">❤️</div>
+
+            <h2>Forever Yours</h2>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with all my love ❤️
+    </div>
+
+</div>
+
+<script>
+function openLetter() {
+    document.getElementById("letter").style.display = "block";
+}
+
+function showFinal() {
+    document.getElementById("final").style.display = "block";
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "floating";
+    heart.innerHTML = ["❤️", "💗", "💕", "✨", "💖"][Math.floor(Math.random()*5)];
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (5 + Math.random()*5) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 700);
+</script>
+
+</body>
+</html>
+
